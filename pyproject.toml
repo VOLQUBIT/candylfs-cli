@@ -46,9 +46,9 @@ dev = [
 candy-lfs = "candy_lfs.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/candy-lfs/candy-lfs-cli"
-Repository = "https://github.com/candy-lfs/candy-lfs-cli"
-Issues = "https://github.com/candy-lfs/candy-lfs-cli/issues"
+Homepage = "https://github.com/VOLQUBIT/candylfs-cli"
+Repository = "https://github.com/VOLQUBIT/candylfs-cli"
+Issues = "https://github.com/VOLQUBIT/candylfs-cli/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/candy_lfs"]

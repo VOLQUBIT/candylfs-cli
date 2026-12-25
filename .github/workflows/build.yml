@@ -211,7 +211,7 @@ jobs:
               -a "$DEB_ARCH" \
               --description "CLI tool for Candy LFS - Git LFS server with GitHub authentication" \
               --maintainer "Candy LFS Team" \
-              --url "https://github.com/candy-lfs/candy-lfs-cli" \
+              --url "https://github.com/VOLQUBIT/candylfs-cli" \
               -C pkg_root \
               -p "dist/candy-lfs-${VERSION}-linux-${ARCH}.deb" \
               .
@@ -223,7 +223,7 @@ jobs:
               -a "$RPM_ARCH" \
               --description "CLI tool for Candy LFS - Git LFS server with GitHub authentication" \
               --maintainer "Candy LFS Team" \
-              --url "https://github.com/candy-lfs/candy-lfs-cli" \
+              --url "https://github.com/VOLQUBIT/candylfs-cli" \
               -C pkg_root \
               -p "dist/candy-lfs-${VERSION}-linux-${ARCH}.rpm" \
               .

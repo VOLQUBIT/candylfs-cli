@@ -16,7 +16,7 @@ __BUILD_LFS_ENDPOINT__ = ""
 __BUILD_COMMIT__ = ""
 __BUILD_TAG__ = ""
 
-GITHUB_REPO = "candylfs/candylfs-cli"
+GITHUB_REPO = "VOLQUBIT/candylfs-cli"
 
 DEFAULT_API_ENDPOINT = __BUILD_API_ENDPOINT__ or os.getenv("CANDY_LFS_API_ENDPOINT", "")
 DEFAULT_LFS_ENDPOINT = __BUILD_LFS_ENDPOINT__ or os.getenv("CANDY_LFS_LFS_ENDPOINT", "")
